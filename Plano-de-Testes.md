@@ -28,6 +28,7 @@ A implementação ocorrerá diretamente no código, conforme a [documentação d
 | Receber um **DELETE** para apagar um registro sem o ID na rota | Será retornado um erro 404 - Not Found, pois não existe rota do tipo DELETE sem o id |
 
 ## Testes de Sistema
+Os testes de sistema são criados como roteiros para testes realizados pelo usuário. Cada teste possui a ação e os resultados esperados; caso os mesmos não sejam alcançados, os erros devem ser registrados.
 
 | ID | Objetivo | Papel | Ação ou Caminho | Detalhes | Resultados esperados | Resultados recebidos |
 | :------------- |:-------------| :------------- |:-------------| :-------------| :------------- |:-------------|
