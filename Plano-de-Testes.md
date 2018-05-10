@@ -1,5 +1,3 @@
-# Plano de Testes
-
 ## Testes unitários
 
 ### Frontend
